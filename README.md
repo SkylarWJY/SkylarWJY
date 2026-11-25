@@ -22,4 +22,4 @@ ex-Morgan Stanley/Citi AVP · Columbia MS Applied Analytics · NYC
 
 ## Contact
 
-skylar.expansio@gmail.com · [skylarnyc.com](https://skylarnyc.com)
+[skylarnyc.com](https://skylarnyc.com)
